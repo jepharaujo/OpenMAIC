@@ -1,0 +1,39 @@
+BEFORE
+desktop-light
+  activeButton: - button "Jump to this line": Abra as anotações para revisar a aula.
+  disabledButton: - button "Jump unavailable for this line" [disabled]: Esta etapa pertence à próxima página.
+  currentTitle: Jump to this line
+  otherSceneTitle: Jump unavailable for this line
+  checked: enabled jump selected narration row in the actual classroom
+desktop-dark
+  activeButton: - button "Jump to this line": Abra as anotações para revisar a aula.
+  disabledButton: - button "Jump unavailable for this line" [disabled]: Esta etapa pertence à próxima página.
+  currentTitle: Jump to this line
+  otherSceneTitle: Jump unavailable for this line
+  checked: enabled jump selected narration row in the actual classroom
+mobile-light
+  activeButton: - button "Jump to this line": Abra as anotações para revisar a aula.
+  disabledButton: - button "Jump unavailable for this line" [disabled]: Esta etapa pertence à próxima página.
+  currentTitle: Jump to this line
+  otherSceneTitle: Jump unavailable for this line
+  checked: enabled jump selected narration row in the actual classroom
+
+AFTER
+desktop-light
+  activeButton: - button "Ir para este trecho": Abra as anotações para revisar a aula.
+  disabledButton: - button "Não é possível ir para este trecho" [disabled]: Esta etapa pertence à próxima página.
+  currentTitle: Ir para este trecho
+  otherSceneTitle: Não é possível ir para este trecho
+  checked: enabled jump selected narration row in the actual classroom
+desktop-dark
+  activeButton: - button "Ir para este trecho": Abra as anotações para revisar a aula.
+  disabledButton: - button "Não é possível ir para este trecho" [disabled]: Esta etapa pertence à próxima página.
+  currentTitle: Ir para este trecho
+  otherSceneTitle: Não é possível ir para este trecho
+  checked: enabled jump selected narration row in the actual classroom
+mobile-light
+  activeButton: - button "Ir para este trecho": Abra as anotações para revisar a aula.
+  disabledButton: - button "Não é possível ir para este trecho" [disabled]: Esta etapa pertence à próxima página.
+  currentTitle: Ir para este trecho
+  otherSceneTitle: Não é possível ir para este trecho
+  checked: enabled jump selected narration row in the actual classroom
